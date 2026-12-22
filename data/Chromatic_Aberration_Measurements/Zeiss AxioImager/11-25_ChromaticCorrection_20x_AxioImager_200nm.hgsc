@@ -1,0 +1,10 @@
+# Huygens Chromatic shift template file
+# Format: nested Tcl-style list
+# Saved: Wed Dec 10 11:20:51 EST 2025
+
+info {title {Chromatic shift template} version 2.1 templateName 11-25_ChromaticCorrection_20x_AxioImager_1um date {Wed Dec 10 11:20:51 EST 2025}}
+taskList {shift:0 shift:1 shift:2 shift:3}
+shift:0 {q standard vector {0.061 -0.028 0.188} reference 0 channel 0 lambdaEm 673 lambdaEx 650 lambdaSted 0 mType widefield estMethod 0}
+shift:1 {q standard vector {0.236 -0.109 0.052} reference 0 channel 1 lambdaEm 572 lambdaEx 545 lambdaSted 0 mType widefield estMethod 0}
+shift:2 {q standard vector {0.0 0.0 0.0} reference 1 channel 2 lambdaEm 509 lambdaEx 488 lambdaSted 0 mType widefield estMethod 0}
+shift:3 {q standard vector {-0.047 -0.115 -0.374} reference 0 channel 3 lambdaEm 465 lambdaEx 353 lambdaSted 0 mType widefield estMethod 0}
