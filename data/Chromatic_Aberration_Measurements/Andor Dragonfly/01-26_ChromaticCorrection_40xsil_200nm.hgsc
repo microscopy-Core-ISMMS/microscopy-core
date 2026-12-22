@@ -1,0 +1,10 @@
+# Huygens Chromatic shift template file
+# Format: nested Tcl-style list
+# Saved: Wed Jan 21 12:21:23 EST 2026
+
+info {title {Chromatic shift template} version 2.1 templateName 01-26_ChromaticCorrection_40xsil_200nm date {Wed Jan 21 12:21:23 EST 2026}}
+taskList {shift:0 shift:1 shift:2 shift:3}
+shift:0 {q standard vector {0.069 0.113 -0.406} reference 0 channel 0 lambdaEm 685 lambdaEx 640 lambdaSted 0 mType confocal estMethod 0}
+shift:1 {q standard vector {0.032 0.01 -0.064} reference 0 channel 1 lambdaEm 594 lambdaEx 561 lambdaSted 0 mType confocal estMethod 0}
+shift:2 {q standard vector {0.0 0.0 0.0} reference 1 channel 2 lambdaEm 521 lambdaEx 488 lambdaSted 0 mType confocal estMethod 0}
+shift:3 {q standard vector {0.198 -0.031 -0.623} reference 0 channel 3 lambdaEm 442 lambdaEx 405 lambdaSted 0 mType confocal estMethod 0}
